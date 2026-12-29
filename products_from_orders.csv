@@ -1,0 +1,16 @@
+Product ID,Product Name,Category,Unit Price,Orders Count,Total Quantity Ordered
+P1001,Wireless Mouse,Electronics,24.99,713,2076
+P1002,USB-C Hub,Electronics,39.50,666,2034
+P1003,Desk Lamp,Home,32.00,668,2004
+P1004,Ceramic Mug,Home,12.75,640,1964
+P1005,Notebook Set,Office,18.25,653,1953
+P1006,Water Bottle,Accessories,21.00,684,2101
+P1007,Bluetooth Speaker,Electronics,54.99,610,1861
+P1008,Cotton Tote Bag,Accessories,14.00,688,1992
+P1009,Yoga Mat,Fitness,29.95,650,1887
+P1010,Throw Blanket,Home,45.00,665,2013
+P1011,Mechanical Keyboard,Electronics,79.99,661,1996
+P1012,Stainless Lunch Box,Kitchen,26.50,661,1960
+P1013,Running Socks (3-pack),Fitness,16.99,678,2001
+P1014,Planner,Office,22.00,702,2034
+P1015,Phone Stand,Electronics,17.50,661,2027
